@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>秋の海外旅行 - 大人の贅沢な旅</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+        }
+        .autumn-gradient {
+            background: linear-gradient(135deg, #8B4513 0%, #CD853F 25%, #D2691E 50%, #B8860B 75%, #DAA520 100%);
+        }
+        .hero-overlay {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6));
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .leaf-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+    </style>
+</head>
+<body class="bg-amber-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <span class="text-2xl">🍂</span>
+                    <h1 class="ml-2 text-2xl font-bold text-amber-800">秋旅プレミアム</h1>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#destinations" class="text-amber-700 hover:text-amber-900 font-medium">旅行先</a>
+                    <a href="#features" class="text-amber-700 hover:text-amber-900 font-medium">特徴</a>
+                    <a href="#contact" class="text-amber-700 hover:text-amber-900 font-medium">お問い合わせ</a>
+                </nav>
+                <button class="bg-amber-600 text-white px-6 py-2 rounded-full hover:bg-amber-700 transition-colors">
+                    資料請求
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center autumn-gradient">
+        <div class="hero-overlay absolute inset-0"></div>
+        <div class="relative z-10 text-center text-white max-w-4xl mx-auto px-4">
+            <div class="leaf-animation inline-block text-6xl mb-4">🍁</div>
+            <h2 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                大人のための<br>
+                <span class="text-yellow-300">秋の海外旅行</span>
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 leading-relaxed">
+                人生経験豊富な50〜60代の皆様に贈る<br>
+                特別な秋の海外旅行プラン
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-yellow-500 text-amber-900 px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-400 transition-colors shadow-lg">
+                    🍂 秋のプランを見る
+                </button>
+                <button class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-amber-900 transition-colors">
+                    📞 相談する
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-amber-800 mb-4">なぜ秋の海外旅行なのか</h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    50〜60代の皆様にとって最適な旅行シーズンである秋の魅力をご紹介します
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-amber-50 rounded-2xl card-hover">
+                    <div class="text-5xl mb-4">🌡️</div>
+                    <h4 class="text-2xl font-semibold text-amber-800 mb-4">快適な気候</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        暑すぎず寒すぎない秋の気候は、長時間の観光や散策に最適。体への負担も少なく、ゆったりと旅を楽しめます。
+                    </p>
+                </div>
+                
+                <div class="text-center p-8 bg-amber-50 rounded-2xl card-hover">
+                    <div class="text-5xl mb-4">👥</div>
+                    <h4 class="text-2xl font-semibold text-amber-800 mb-4">観光客が少ない</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        夏の繁忙期を過ぎた秋は、人混みを避けてゆっくりと観光地を楽しむことができます。写真撮影にも最適です。
+                    </p>
+                </div>
+                
+                <div class="text-center p-8 bg-amber-50 rounded-2xl card-hover">
+                    <div class="text-5xl mb-4">💰</div>
+                    <h4 class="text-2xl font-semibold text-amber-800 mb-4">お得な料金</h4>
+                    <p class="text-gray-600 leading-relaxed">
+                        ピークシーズンを外した秋は、航空券やホテル代がお得。同じ予算でワンランク上の旅行を楽しめます。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="py-20 bg-gradient-to-b from-amber-50 to-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-amber-800 mb-4">おすすめ秋の旅行先</h3>
+                <p class="text-xl text-gray-600">紅葉と文化を楽しむ特別なプラン</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- カナダ -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-red-400 to-orange-600 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-2">🍁</div>
+                            <h4 class="text-2xl font-bold">カナダ</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold text-amber-800 mb-3">メープル街道の紅葉</h5>
+                        <p class="text-gray-600 mb-4">世界最高峰の紅葉を楽しむ8日間の旅。ナイアガラの滝と合わせて大自然を満喫。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">¥298,000〜</span>
+                            <button class="bg-amber-600 text-white px-4 py-2 rounded-full hover:bg-amber-700 transition-colors">
+                                詳細を見る
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ドイツ -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-yellow-400 to-red-500 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-2">🏰</div>
+                            <h4 class="text-2xl font-bold">ドイツ</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold text-amber-800 mb-3">ロマンチック街道</h5>
+                        <p class="text-gray-600 mb-4">古城と紅葉のコントラストが美しいロマンチック街道を巡る10日間の優雅な旅。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">¥358,000〜</span>
+                            <button class="bg-amber-600 text-white px-4 py-2 rounded-full hover:bg-amber-700 transition-colors">
+                                詳細を見る
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 韓国 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-orange-400 to-red-600 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-2">🏯</div>
+                            <h4 class="text-2xl font-bold">韓国</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold text-amber-800 mb-3">秋の韓国満喫</h5>
+                        <p class="text-gray-600 mb-4">紅葉の名所と韓国グルメを楽しむ4日間。温泉とエステでリラックスも。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">¥128,000〜</span>
+                            <button class="bg-amber-600 text-white px-4 py-2 rounded-full hover:bg-amber-700 transition-colors">
+                                詳細を見る
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- イタリア -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-amber-400 to-orange-600 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-2">🍇</div>
+                            <h4 class="text-2xl font-bold">イタリア</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold text-amber-800 mb-3">トスカーナの収穫祭</h5>
+                        <p class="text-gray-600 mb-4">ワインの収穫時期に合わせたトスカーナ地方の美食と芸術を楽しむ9日間。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">¥428,000〜</span>
+                            <button class="bg-amber-600 text-white px-4 py-2 rounded-full hover:bg-amber-700 transition-colors">
+                                詳細を見る
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 中国 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-red-500 to-yellow-500 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-2">🏔️</div>
+                            <h4 class="text-2xl font-bold">中国</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold text-amber-800 mb-3">九寨溝の紅葉</h5>
+                        <p class="text-gray-600 mb-4">世界遺産九寨溝の絶景紅葉と中国文化を体験する7日間の特別な旅。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">¥248,000〜</span>
+                            <button class="bg-amber-600 text-white px-4 py-2 rounded-full hover:bg-amber-700 transition-colors">
+                                詳細を見る
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- アメリカ -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-orange-500 to-red-600 flex items-center justify-center">
+                        <div class="text-center text-white">
+                            <div class="text-6xl mb-2">🦅</div>
+                            <h4 class="text-2xl font-bold">アメリカ</h4>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h5 class="text-xl font-semibold text-amber-800 mb-3">ニューイングランド</h5>
+                        <p class="text-gray-600 mb-4">アメリカ東海岸の美しい紅葉とボストンの歴史を巡る8日間の文化的な旅。</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-bold text-amber-600">¥398,000〜</span>
+                            <button class="bg-amber-600 text-white px-4 py-2 rounded-full hover:bg-amber-700 transition-colors">
+                                詳細を見る
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Services -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-amber-800 mb-4">50〜60代の方への特別サービス</h3>
+                <p class="text-xl text-gray-600">安心・快適な旅のためのきめ細やかなサポート</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-3">🏥</div>
+                    <h4 class="text-lg font-semibold text-amber-800 mb-2">24時間医療サポート</h4>
+                    <p class="text-sm text-gray-600">現地での急な体調不良にも日本語で対応</p>
+                </div>
+                
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-3">🧳</div>
+                    <h4 class="text-lg font-semibold text-amber-800 mb-2">荷物軽量化サポート</h4>
+                    <p class="text-sm text-gray-600">必要最小限の荷物で快適な旅をご提案</p>
+                </div>
+                
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-3">🚌</div>
+                    <h4 class="text-lg font-semibold text-amber-800 mb-2">専用送迎車</h4>
+                    <p class="text-sm text-gray-600">空港からホテルまで快適な専用車でご案内</p>
+                </div>
+                
+                <div class="text-center p-6 bg-amber-50 rounded-xl">
+                    <div class="text-4xl mb-3">👨‍⚕️</div>
+                    <h4 class="text-lg font-semibold text-amber-800 mb-2">添乗員同行</h4>
+                    <p class="text-sm text-gray-600">経験豊富な添乗員が全行程をサポート</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-gradient-to-b from-amber-50 to-orange-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl font-bold text-amber-800 mb-4">お客様の声</h3>
+                <p class="text-xl text-gray-600">実際にご参加いただいたお客様からの感想</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-3xl mr-3">👩</div>
+                        <div>
+                            <h4 class="font-semibold text-amber-800">田中様（58歳）</h4>
+                            <p class="text-sm text-gray-600">カナダツアー参加</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        「メープル街道の紅葉は想像以上に美しく、添乗員さんのサポートも手厚くて安心でした。同世代の方々との出会いも楽しかったです。」
+                    </p>
+                    <div class="mt-4 text-yellow-400">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-3xl mr-3">👨</div>
+                        <div>
+                            <h4 class="font-semibold text-amber-800">佐藤様（62歳）</h4>
+                            <p class="text-sm text-gray-600">ドイツツアー参加</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        「ロマンチック街道の古城巡りは夢のようでした。ゆったりとしたスケジュールで体に負担なく楽しめました。」
+                    </p>
+                    <div class="mt-4 text-yellow-400">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="text-3xl mr-3">👫</div>
+                        <div>
+                            <h4 class="font-semibold text-amber-800">山田ご夫妻（55歳・53歳）</h4>
+                            <p class="text-sm text-gray-600">イタリアツアー参加</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed">
+                        「トスカーナのワイナリー巡りは最高でした。夫婦で参加しましたが、お互いに新しい発見があり、素晴らしい思い出になりました。」
+                    </p>
+                    <div class="mt-4 text-yellow-400">
+                        ⭐⭐⭐⭐⭐
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 autumn-gradient">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <div class="text-white">
+                <div class="text-6xl mb-6">🍂</div>
+                <h3 class="text-4xl font-bold mb-6">今すぐ秋の旅を始めませんか？</h3>
+                <p class="text-xl mb-8 leading-relaxed">
+                    人生の新しい章を彩る特別な旅行体験をご提供します。<br>
+                    まずはお気軽にご相談ください。
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-yellow-500 text-amber-900 px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-400 transition-colors shadow-lg">
+                        📞 無料相談予約
+                    </button>
+                    <button class="border-2 border-white text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-white hover:text-amber-900 transition-colors">
+                        📧 資料請求
+                    </button>
+                </div>
+                <p class="mt-6 text-yellow-200">
+                    📞 フリーダイヤル: 0120-123-456（平日9:00-18:00）
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-amber-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <span class="text-2xl mr-2">🍂</span>
+                        <h4 class="text-xl font-bold">秋旅プレミアム</h4>
+                    </div>
+                    <p class="text-amber-200 leading-relaxed">
+                        50〜60代の皆様に最高の秋の海外旅行体験をお届けします。
+                    </p>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">お問い合わせ</h5>
+                    <div class="space-y-2 text-amber-200">
+                        <p>📞 0120-123-456</p>
+                        <p>📧 info@autumn-travel.jp</p>
+                        <p>🏢 東京都渋谷区○○1-2-3</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">営業時間</h5>
+                    <div class="space-y-2 text-amber-200">
+                        <p>平日: 9:00 - 18:00</p>
+                        <p>土曜: 10:00 - 17:00</p>
+                        <p>日祝: 定休日</p>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold mb-4">サービス</h5>
+                    <div class="space-y-2 text-amber-200">
+                        <p>海外旅行企画</p>
+                        <p>添乗員同行ツアー</p>
+                        <p>個人旅行手配</p>
+                        <p>旅行保険</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-amber-700 mt-8 pt-8 text-center text-amber-200">
+                <p>&copy; 2024 秋旅プレミアム. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // スムーススクロール
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // ボタンクリック時のアクション
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                const buttonText = this.textContent.trim();
+                
+                if (buttonText.includes('資料請求') || buttonText.includes('📧 資料請求')) {
+                    alert('資料請求フォームを開きます。\n\nお名前、ご住所、お電話番号をご記入いただき、ご希望の旅行先をお選びください。3営業日以内に詳しい資料をお送りいたします。');
+                } else if (buttonText.includes('相談') || buttonText.includes('📞')) {
+                    alert('お電話での無料相談を承ります。\n\nフリーダイヤル: 0120-123-456\n営業時間: 平日9:00-18:00、土曜10:00-17:00\n\n経験豊富なスタッフがお客様のご希望に合わせた最適なプランをご提案いたします。');
+                } else if (buttonText.includes('詳細を見る')) {
+                    const card = this.closest('.card-hover');
+                    const destination = card.querySelector('h4').textContent;
+                    const tour = card.querySelector('h5').textContent;
+                    alert(`${destination} - ${tour}の詳細\n\n・全食事付き（朝食・昼食・夕食）\n・4つ星以上のホテル宿泊\n・日本語ガイド同行\n・往復航空券込み\n・海外旅行保険付き\n・最少催行人数: 15名\n\nお申し込み・お問い合わせは\nフリーダイヤル: 0120-123-456まで`);
+                } else if (buttonText.includes('秋のプランを見る')) {
+                    document.querySelector('#destinations').scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // ページ読み込み時のアニメーション
+        window.addEventListener('load', function() {
+            const cards = document.querySelectorAll('.card-hover');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(20px)';
+                    card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 100);
+                }, index * 100);
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97b3c63a1036f601',t:'MTc1NzIyMjYwOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
